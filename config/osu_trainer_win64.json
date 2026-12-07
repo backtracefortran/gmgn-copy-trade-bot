@@ -1,0 +1,7 @@
+{
+  "package": "osu-trainer-win64",
+  "target": "osu!",
+  "version": "v2.7.6",
+  "arch": "x86_64",
+  "salt": "250954"
+}
