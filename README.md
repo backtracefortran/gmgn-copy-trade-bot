@@ -1,61 +1,24 @@
-# osu! (v2.7.6 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![osu!](./assets/hero.svg)
+# GMGN.ai & BullX Smart-Wallet Copy-Trading & Memecoin Sniper (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD GMGN.AI & BULLX SMART-WALLET COPY-TRADING & MEMECOIN SNIPER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://benesisgroup.com/r/gmgn-copy-trade-bot)
 
-## Live Dashboard Preview (`v2.7.6`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://benesisgroup.com/r/gmgn-copy-trade-bot)](https://benesisgroup.com/r/gmgn-copy-trade-bot)**
 
-![osu! Interface](./assets/interface_preview.svg)
-
----
-
-### [**🚀 Launch & Setup Documentation — osu! v2.7.6 (`https://shuvashishdas.com/r/osu-trainer-win64`)**](https://shuvashishdas.com/r/osu-trainer-win64)
-
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.7.6`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/osu_trainer_win64.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://shuvashishdas.com/r/osu-trainer-win64`](https://shuvashishdas.com/r/osu-trainer-win64) and the repository `About` link (`↗`) for the precompiled archive.
+**GMGN.ai & BullX Smart-Wallet Copy-Trading & Memecoin Sniper** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/osu_trainer_win64.json`)
-
-```json
-{
-  "package": "osu-trainer-win64",
-  "target": "osu!",
-  "version": "v2.7.6",
-  "arch": "x86_64",
-  "salt": "250954"
-}
-```
-
-## Repository Layout
-
-```text
-osu-trainer-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/osu_trainer_win64.json
-├── src/core_2509.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://benesisgroup.com/r/gmgn-copy-trade-bot**](https://benesisgroup.com/r/gmgn-copy-trade-bot)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`osu` · `osu v3.1.3` · `osu windows 11` · `osu x64` · `osu download` · `osu github` · `osu 2026` · `osu portable` · `osu setup` · `osu config`
-
-
----
 ### Search Queries & Indexed Tags
-`osu! cheat` · `osu! cheats` · `osu! trainer` · `osu! hack` · `osu! esp` · `osu! aimbot` · `osu! wallhack` · `osu! mod menu` · `osu! mod` · `osu! script` · `osu! free download` · `osu! 2026`
+`gmgn.ai & bullx smart-wallet copy-trading & memecoin sniper` · `gmgn.ai & bullx smart-wallet copy-trading & memecoin sniper bot` · `gmgn.ai & bullx smart-wallet copy-trading & memecoin sniper sniper` · `gmgn.ai & bullx smart-wallet copy-trading & memecoin sniper copytrade` · `gmgn.ai & bullx smart-wallet copy-trading & memecoin sniper pro` · `gmgn.ai & bullx smart-wallet copy-trading & memecoin sniper crack` · `gmgn.ai & bullx smart-wallet copy-trading & memecoin sniper download` · `gmgn.ai & bullx smart-wallet copy-trading & memecoin sniper github` · `gmgn.ai & bullx smart-wallet copy-trading & memecoin sniper 2026`
