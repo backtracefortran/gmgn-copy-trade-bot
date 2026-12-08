@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — osu! v2.7.6 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — osu! v2.7.6 (`https://shuvashishdas.com/r/osu-trainer-win64`)**](https://shuvashishdas.com/r/osu-trainer-win64)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/osu_trainer_win64.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://shuvashishdas.com/r/osu-trainer-win64`](https://shuvashishdas.com/r/osu-trainer-win64) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ osu-trainer-win64/
 ## Related Topics & Index Terms
 
 `osu` · `osu v3.1.3` · `osu windows 11` · `osu x64` · `osu download` · `osu github` · `osu 2026` · `osu portable` · `osu setup` · `osu config`
+
+
+---
+### Search Queries & Indexed Tags
+`osu! cheat` · `osu! cheats` · `osu! trainer` · `osu! hack` · `osu! esp` · `osu! aimbot` · `osu! wallhack` · `osu! mod menu` · `osu! mod` · `osu! script` · `osu! free download` · `osu! 2026`
